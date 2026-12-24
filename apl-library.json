@@ -1,0 +1,20 @@
+{
+  "name": "digimat_danfossally",
+  "package": "digimat.danfossally",
+  "version": "1.0.0",
+  "title": "مكتبة digimat_danfossally للغة APL",
+  "description": "مكتبة digimat_danfossally للغة APL. كلمات عربية للغة APL تلف حزمة digimat.danfossally.",
+  "entry": "digimat_danfossally_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "digimat.danfossally"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "digimat_danfossally"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-digimat_danfossally"
+}
