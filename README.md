@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة digimat_danfossally للغة APL
 
 مكتبة digimat_danfossally للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `digimat.danfossally`.
